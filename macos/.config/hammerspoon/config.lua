@@ -42,6 +42,10 @@ local _config = {
 			name = "Qobuz",
 			dimensions = { w = 2100, h = 1325 },
 		},
+		["com.superlogical.rex"] = {
+			name = "Rex",
+			dimensions = { w = 1480, h = 980 },
+		},
 		["com.vscodium"] = {
 			name = "VSCodium",
 			dimensions = { w = 1600, h = 1200 },
@@ -97,7 +101,7 @@ local _config = {
 		switch_app = {
 			mod = { "alt" },
 			keys = {
-				J = "com.mitchellh.ghostty",
+				J = "com.superlogical.rex",
 				K = "net.imput.helium",
 				L = "dev.zed.Zed",
 				[";"] = "com.apple.MobileSMS",
