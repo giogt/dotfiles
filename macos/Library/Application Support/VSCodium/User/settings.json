@@ -18,9 +18,6 @@
   ],
   "dbcode.ai.inlineCompletion": false,
   "dbcode.resultLocation": "panel",
-
-  // Editor
-  "editor.fontSize": 12,
   "editor.fontFamily": "'FiraCode Nerd Font', 'JetBrainsMono Nerd Font', Menlo, Monaco, 'Courier New', monospace",
   "editor.fontLigatures": true,
   "editor.lineNumbers": "relative",
@@ -64,7 +61,7 @@
   "window.zoomLevel": 0.5,
 
   // Workbench
-  "workbench.colorTheme": "Tokyo Night",
+  "workbench.colorTheme": "Nightfox",
   "workbench.editor.useModal": "off",
   "workbench.tree.indent": 16,
   "workbench.view.showQuietly": {
@@ -87,4 +84,5 @@
   "[jsonc]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode",
   },
+  "editor.fontSize": 13,
 }
