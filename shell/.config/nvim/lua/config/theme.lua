@@ -16,7 +16,7 @@ local _themes = {
 				-- Available schemes:
 				--   catppuccin, catppuccin-latte, catppuccin-frappe,
 				--   catppuccin-macchiato, catppuccin-mocha
-				vim.cmd.colorscheme("catppuccin-mocha")
+				vim.cmd.colorscheme("catppuccin")
 			end,
 		},
 	},
@@ -43,7 +43,19 @@ local _themes = {
 			config = function()
 				--   dark: nightfox, duskfox, nordfox, terafox, carbonfox
 				--   light: dayfox, dawnfox
-				vim.cmd.colorscheme("nightfox")
+				vim.cmd.colorscheme("duskfox")
+			end,
+		},
+	},
+	lavender = {
+		name = "lavender",
+		lazy_spec = {
+			url = "https://codeberg.org/jthvai/lavender.nvim",
+			branch = "stable", -- versioned tags + docs updates from main
+			lazy = false,
+			priority = 1000,
+			config = function(_, opts)
+				vim.cmd.colorscheme("lavender")
 			end,
 		},
 	},
@@ -88,9 +100,10 @@ local _themes = {
 					comments = { italic = true },
 					keywords = { italic = false, bold = true },
 					-- Background styles. Can be "dark", "transparent" or "normal"
-					sidebars = "dark",
-					floats = "dark",
+					sidebars = "transparent",
+					floats = "transparent",
 				},
+				transparent = true, -- use default terminal background color
 				dim_inactive = true,
 				lualine_bold = true,
 			},
