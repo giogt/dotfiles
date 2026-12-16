@@ -153,7 +153,7 @@ local function setWindowFrame(win, dimensions, offset)
 	win:focus()
 end
 
-addBindingToFocusedWindow({ "ctrl", "alt" }, "D", function(win)
+addBindingToFocusedWindow({ "alt" }, "D", function(win)
 	local button, input =
 		hs.dialog.textPrompt("Window dimensions", "Enter dimensions (WxH):", "1600x1150", "OK", "Cancel")
 
@@ -171,12 +171,24 @@ end)
 
 -- -----------------------------------------------------------------------------
 -- Set default size and position for the current window
+--
+-- The default size and position for each app is read from the configuration.
+-- If the current app doesn't have a default size defined, then the current
+-- window size is kept as is and the window is moved to the center.
 -- -----------------------------------------------------------------------------
 
 addBindingToFocusedWindow({ "alt" }, "S", function(win)
 	local bundleID = win:application():bundleID()
 	local appConfig = config.apps[bundleID]
+	local dimensions
+	local offset
 	if appConfig ~= nil then
-		setWindowFrame(win, appConfig.dimensions, appConfig.offset)
+		dimensions = appConfig.dimensions
+		offset = appConfig.offset
+	else
+		local frame = win:frame()
+		dimensions = { w = frame.w, h = frame.h }
 	end
+
+	setWindowFrame(win, dimensions, offset)
 end)
