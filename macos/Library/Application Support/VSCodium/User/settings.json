@@ -18,7 +18,7 @@
   ],
   "dbcode.ai.inlineCompletion": false,
   "dbcode.resultLocation": "panel",
-  "editor.fontFamily": "'FiraCode Nerd Font', 'JetBrainsMono Nerd Font', Menlo, Monaco, 'Courier New', monospace",
+  "editor.fontFamily": "'JetBrainsMono Nerd Font', 'FiraCode Nerd Font', Menlo, Monaco, 'Courier New', monospace",
   "editor.fontLigatures": true,
   "editor.lineNumbers": "relative",
 
