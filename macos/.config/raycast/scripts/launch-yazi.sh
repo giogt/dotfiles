@@ -14,7 +14,7 @@
 # @raycast.author giogt
 
 # Open with Ghostty
-open -na /Applications/Ghostty.app/Contents/MacOS/ghostty --args --window-width=170 --window-height=62 --quit-after-last-window-closed=true --command=yazi
+open -na /Applications/Ghostty.app/Contents/MacOS/ghostty --args --window-width=180 --window-height=62 --quit-after-last-window-closed=true --command="$HOME/.local/share/mise/shims/yazi"
 
 # Open with Alacritty
 # open -na /Applications/Alacritty.app/Contents/MacOS/alacritty --args --title "Yazi" --command yazi $HOME
