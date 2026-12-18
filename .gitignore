@@ -1,6 +1,7 @@
 dev/.config/mise/github_tokens.toml
 dev/.config/litecli/history
 dev/.config/litecli/log
+dev/.config/opencode/service.json
 neomutt/.config/neomutt/keys
 shell/.config/jj/repos/**/
 shell/.gitconfig-personal
@@ -11,4 +12,3 @@ shell/.gitconfig-work
 \[local\].*
 \[personal\].*
 \[work\].*
-
