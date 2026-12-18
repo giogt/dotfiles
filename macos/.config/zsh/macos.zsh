@@ -9,18 +9,18 @@ alias attr-quarantine-remove="sudo xattr -r -d com.apple.quarantine"
 # ollama
 #
 
-# Context window: 64K tokens for coding agents, file reads, and tool calls
-# (On a 48 GB Mac, Ollama defaults to 32K because macOS reports < 48 GiB usable VRAM)
-export OLLAMA_CONTEXT_LENGTH=65536
+# Context window
+# The default on my machine should be 32k. Tweak it if necessary.
+# export OLLAMA_CONTEXT_LENGTH=32768
 
-# KV cache & attention: Halves context memory usage with near-zero quality los
-export OLLAMA_FLASH_ATTENTION=1
-export OLLAMA_KV_CACHE_TYPE=q8_0
+# cache type q8_0 is a memory-saving choice for longer contexts
+# select it when memory is a concern
+# export OLLAMA_KV_CACHE_TYPE=q8_0
+# export OLLAMA_FLASH_ATTENTION=1 # required by cache type q8_0. it should be already enabled by default
 
-# Single-user memory efficiency
 # Prevents reserving extra KV cache slots & keeps only 1 model loaded
 export OLLAMA_NUM_PARALLEL=1
 export OLLAMA_MAX_LOADED_MODELS=1
 
-# Increases idle retention to 15m so the model stays warm during brief pauses
-export OLLAMA_KEEP_ALIVE=15m
+# The default should be fine, increase to 15 minutes or more if necessary
+# export OLLAMA_KEEP_ALIVE=15m
