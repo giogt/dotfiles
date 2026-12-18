@@ -4,52 +4,53 @@ npm.package_manager = "bun"
 
 [tools]
 
-aube = "latest" # js package manager
+aube = "latest"    # js package manager
 bat = "latest"
-bottom = "latest" # process/system monitor tui
-bun = "latest" # js package manager and runtime
+bottom = "latest"  # process/system monitor tui
+bun = "latest"     # js package manager and runtime
 cmake = "latest"
 cowsay = "latest"
-deno = "latest" # js runtime
-eza = "latest" # list files and directories (ls modern alternative)
-fd = "latest" # find entries in your filesystem (find modern alternative)
-fzf = "latest" # fuzzy finder
+deno = "latest"    # js runtime
+dprint = "latest"  # code formatter
+eza = "latest"     # list files and directories (ls modern alternative)
+fd = "latest"      # find entries in your filesystem (find modern alternative)
+fzf = "latest"     # fuzzy finder
 go = "latest"
 gradle = "latest"
 java = "temurin"
-jj = "latest" # jujutsu
-jq = "latest" # JSON processor
-just = "latest" # just a command runner
+jj = "latest"      # jujutsu
+jq = "latest"      # JSON processor
+just = "latest"    # just a command runner
 kotlin = "latest"
-hurl = "latest" # run and test HTTP requests
+hurl = "latest"    # run and test HTTP requests
 lazygit = "latest" # git TUI
 lua = "latest"
 # luajit = "latest"
 lua-language-server = "latest"
 make = "latest"
 neovim = "latest"
-node = "latest" # js runtime
-npm = "latest" # js package manager
+node = "latest"                # js runtime
+npm = "latest"                 # js package manager
 opencode = "latest"
-prettier = "latest" # opinionanted code formatter
-ripgrep = "latest" # search tool (grep modern alternative)
+prettier = "latest"            # opinionanted code formatter
+ripgrep = "latest"             # search tool (grep modern alternative)
 rust = "latest"
 rust-analyzer = "latest"
-sd = "latest" # find-and-replace CLI (sed modern alternative)
+sd = "latest"                  # find-and-replace CLI (sed modern alternative)
 starship = "latest"
 stylua = "latest"
 television = "latest"
 tmux = "latest"
 tree-sitter = "latest"
-vale = "latest" # linter for prose (Markdown, AsciiDoc, reStructuredText, HTML, etc.)
-uv = "latest" # Python package and project manager
+vale = "latest"                # linter for prose (Markdown, AsciiDoc, reStructuredText, HTML, etc.)
+uv = "latest"                  # Python package and project manager
 watchexec = "latest"
 # xcbeautify = "latest" # format swift and xcodebuild command output
-xh = "latest" # HTTP client CLI (curl modern alternative)
-yazi = "latest" # terminal file manager
+xh = "latest"     # HTTP client CLI (curl modern alternative)
+yazi = "latest"   # terminal file manager
 yt-dlp = "latest" # YouTube downloader
 zig = "latest"
-zls = "latest" # Zig language server
+zls = "latest"    # Zig language server
 zoxide = "latest"
 
 # "aqua:YS-L/csvlens" = "latest" # CSV viewer TUI
@@ -63,13 +64,10 @@ zoxide = "latest"
 "npm:@earendil-works/pi-coding-agent" = "latest"
 "npm:typescript" = "latest"
 
-"pipx:hf" = "latest" # Hugging Face CLI
+"pipx:hf" = "latest"      # Hugging Face CLI
 "pipx:litecli" = "latest" # SQLite CLI
 
 [env]
 
 GOPATH = "{{ env.HOME }}/.go"
-_.path = [
-    "~/.go/bin"
-]
-
+_.path = ["~/.go/bin"]
