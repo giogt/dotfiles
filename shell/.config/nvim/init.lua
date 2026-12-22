@@ -18,7 +18,7 @@ if vim.g.vscode then
 	--  Load a minimal set of config
 	require("config.clipboard")
 	require("config.motions")
-	require("config.lazy-vscode")
+	require("config.lazy").setup()
 else
 	-- VS Code extension is not enabled
 	--  This is the main Neovim config
@@ -44,5 +44,5 @@ else
 	require("config.terminal")
 	require("config.windows")
 	-- load Lazy plugin manager last
-	require("config.lazy")
+	require("config.lazy").setup()
 end
