@@ -8,7 +8,7 @@
 vim.diagnostic.config({
 	update_in_insert = false,
 	severity_sort = true,
-	float = { border = "rounded", source = "if_many" },
+	float = { source = "if_many" },
 	underline = { severity = vim.diagnostic.severity.ERROR },
 
 	-- Can switch between these as you prefer
