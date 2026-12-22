@@ -10,9 +10,16 @@ return { -- Useful plugin to show you pending keybinds.
 
 		-- Document existing key chains
 		spec = {
-			{ "<leader>s", group = "[S]earch", mode = { "n", "v" } },
-			{ "<leader>t", group = "[T]oggle" },
+			{ "<leader>b", group = "[B]uffer" },
+			{ "<leader>c", group = "[C]ode" },
+			{ "<leader>d", group = "[D]iagnostics" },
 			{ "<leader>h", group = "Git [H]unk", mode = { "n", "v" } },
+			{ "<leader>n", group = "[N]eovim" },
+			{ "<leader>o", group = "[O]pen" },
+			{ "<leader>s", group = "[S]earch todos" },
+			{ "<leader>t", group = "[T]oggle" },
+			{ "<leader>x", group = "Trouble" },
+			{ "<leader>/", group = "[G]rep" },
 		},
 	},
 }
