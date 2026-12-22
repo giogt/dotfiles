@@ -26,8 +26,6 @@ else
 	if vim.g.neovide then
 		-- Load Neovide-specific modules
 		require("config.neovide")
-	else
-		-- Load Neovim-specific modules
 	end
 
 	-- The remaining modules are loaded for both Neovim and Neovide
@@ -37,7 +35,6 @@ else
 	require("config.clipboard")
 	require("config.commands")
 	require("config.diagnostics")
-	require("config.lsp-servers")
 	require("config.motions")
 	require("config.options")
 	require("config.search")
