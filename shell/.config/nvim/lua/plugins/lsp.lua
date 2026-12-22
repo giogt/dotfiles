@@ -5,11 +5,6 @@ return { -- LSP Plugins
 	-- Main LSP Configuration
 	"neovim/nvim-lspconfig",
 	dependencies = {
-		-- Note: `opts = {}` is the same as calling `require('mason').setup({})`
-		-- { "mason-org/mason.nvim", opts = {} },
-		-- { "mason-org/mason-lspconfig.nvim", opts = {} },
-		-- "WhoIsSethDaniel/mason-tool-installer.nvim",
-
 		-- Status updates for LSP.
 		{ "j-hui/fidget.nvim", opts = {} },
 

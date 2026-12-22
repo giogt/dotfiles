@@ -1,5 +1,12 @@
---  Add/remove any required LSP here. They will automatically be installed.
---  See `:help lsp-config` for information about keys and how to configure
+--  Add/remove any required LSP here.
+--
+--  Servers must already be installed globally at a system or user level (e.g.
+--  via mise or cargo).
+--
+--  The Mason plugin could install them automatically specifically for Neovim,
+--  but I recommend against using Mason to avoid duplication of servers.
+--
+--  See `:help lsp-config` for further information about LSP configuration
 --
 --  NOTE: for some languages, consider using a specific plugin instead of
 --  adding a LSP here. For example:
