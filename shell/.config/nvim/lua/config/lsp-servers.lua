@@ -4,7 +4,6 @@
 --  NOTE: for some languages, consider using a specific plugin instead of
 --  adding a LSP here. For example:
 --  - https://github.com/mrcjkb/rustaceanvim instead of the `rust_analyzer` LSP
---  - https://github.com/pmizio/typescript-tools.nvim instead of the `ts_ls` LSP
 
 local M = {}
 
@@ -45,6 +44,7 @@ local _servers = {
 			},
 		},
 	},
+	tsc = {},
 	zls = {},
 }
 
