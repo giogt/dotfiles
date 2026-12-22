@@ -1,3 +1,8 @@
+-- VS Code extension only (see config/lazy.lua)
+--
+-- VS Code provides its own status bar/UI, so statusline and other UI modules
+-- stay disabled.
+
 return { -- Collection of various small independent plugins/modules
 	"nvim-mini/mini.nvim",
 	config = function()
