@@ -20,6 +20,7 @@ go = "latest"
 gradle = "latest"
 java = "temurin"
 jj = "latest"      # jujutsu
+jjui = "latest"    # jujutsu TUI
 jq = "latest"      # JSON processor
 just = "latest"    # just a command runner
 kotlin = "latest"
