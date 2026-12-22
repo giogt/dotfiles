@@ -1,5 +1,3 @@
-local hs = hs
-
 local function log(s, ...)
 	print(string.format("windows.lua: " .. s, ...))
 end

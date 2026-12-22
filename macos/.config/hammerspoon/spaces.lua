@@ -1,4 +1,3 @@
-local hs = hs
 local spaces = require("hs.spaces")
 
 -- ------------------------------------
