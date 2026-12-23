@@ -61,7 +61,7 @@
   "window.zoomLevel": 0.5,
   
   // Workbench
-  "workbench.colorTheme": "Dark Modern",
+  "workbench.colorTheme": "Tokyo Night",
   "workbench.editor.useModal": "off",
   "workbench.tree.indent": 16,
   "workbench.view.showQuietly": {
