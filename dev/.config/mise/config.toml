@@ -24,6 +24,7 @@ jjui = "latest"    # jujutsu TUI
 jq = "latest"      # JSON processor
 just = "latest"    # just a command runner
 kotlin = "latest"
+hunk = "latest"    # diff viewer TUI
 hurl = "latest"    # run and test HTTP requests
 lazygit = "latest" # git TUI
 lua = "latest"
