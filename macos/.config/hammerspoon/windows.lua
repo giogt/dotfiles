@@ -151,7 +151,7 @@ local function setWindowFrame(win, dimensions, offset)
 	win:focus()
 end
 
-addBindingToFocusedWindow({ "alt" }, "D", function(win)
+addBindingToFocusedWindow({ "ctrl", "alt" }, "D", function(win)
 	local button, input =
 		hs.dialog.textPrompt("Window dimensions", "Enter dimensions (WxH):", "1600x1150", "OK", "Cancel")
 
