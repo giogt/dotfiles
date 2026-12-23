@@ -152,10 +152,11 @@ local function setWindowFrame(win, dimensions, offset)
 end
 
 addBindingToFocusedWindow({ "ctrl", "alt" }, "D", function(win)
+	---@type string|nil, string|nil
 	local button, input =
 		hs.dialog.textPrompt("Window dimensions", "Enter dimensions (WxH):", "1600x1150", "OK", "Cancel")
 
-	if button == "OK" then
+	if button == "OK" and input ~= nil then
 		local w, h = input:match("(%d+)x(%d+)")
 		if w and h then
 			w, h = tonumber(w), tonumber(h)
