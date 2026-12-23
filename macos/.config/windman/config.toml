@@ -187,3 +187,8 @@ height = 1200
 [apps."com.google.Chrome.app.pommaclcbfghclhalboakcipcmmndhcj"]
 width = 1392
 height = 1080
+
+# dim all but the focused window (experimental feature)
+[dim]
+enabled = false  # restart to apply
+opacity = 50     # black overlay strength, integer percent 0-100
