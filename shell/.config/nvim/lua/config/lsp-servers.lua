@@ -51,6 +51,7 @@ local _servers = {
 			},
 		},
 	},
+	sourcekit = {}, -- Swift
 	tsc = {},
 	zls = {},
 }
