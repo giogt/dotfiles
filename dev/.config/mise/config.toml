@@ -74,3 +74,9 @@ zoxide = "latest"
 
 GOPATH = "{{ env.HOME }}/.go"
 _.path = ["~/.go/bin"]
+
+[tasks.pi-extensions]
+description = "Install Pi coding agent extensions"
+run = [
+  "pi install npm:@aliou/pi-guardrails",
+]
